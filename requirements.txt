@@ -1,0 +1,8 @@
+# 运行环境：Python 3.12，Windows 11 / Linux 均可
+torch>=2.4          # 需含 CUDA 版本以启用 SDPA / Tensor Core 路径；CPU 亦可
+safetensors>=0.4
+numpy>=1.26
+matplotlib>=3.8     # 仅用于生成报告图
+psutil>=5.9         # 峰值内存统计
+huggingface_hub>=0.23  # 仅用于下载权重；推理本身不依赖网络
+transformers>=4.51     # 仅用于分词与正确性对拍，不参与被测路径
